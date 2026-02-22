@@ -1,0 +1,218 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================
+   BTS BRAND COLORS - Extracted from bts.io
+   ============================================
+   
+   Deep Navy Blue (Footer):     #0A1A5F
+   Logo Bar - Light Cyan:       #4AD8E0
+   Logo Bar - Mid Blue:         #0088C7
+   Logo Bar - Dark Blue:        #004E8C
+   Heading Text Color:          #1A2A5F
+   Body Text Color:             #333333
+   Contact Button BG:           #F5F5F5
+   White Background:            #FFFFFF
+   
+   ============================================ */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  /* BTS Brand Colors */
+  --color-bts-navy: var(--bts-navy);
+  --color-bts-cyan: var(--bts-cyan);
+  --color-bts-mid-blue: var(--bts-mid-blue);
+  --color-bts-dark-blue: var(--bts-dark-blue);
+  --color-bts-heading: var(--bts-heading);
+  --color-bts-body: var(--bts-body);
+  --color-bts-gray: var(--bts-gray);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #333333;
+  --card: #ffffff;
+  --card-foreground: #333333;
+  --popover: #ffffff;
+  --popover-foreground: #333333;
+  --primary: #0A1A5F;
+  --primary-foreground: #ffffff;
+  --secondary: #F5F5F5;
+  --secondary-foreground: #333333;
+  --muted: #F5F5F5;
+  --muted-foreground: #666666;
+  --accent: #4AD8E0;
+  --accent-foreground: #0A1A5F;
+  --destructive: #ef4444;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #4AD8E0;
+  --chart-1: #4AD8E0;
+  --chart-2: #0088C7;
+  --chart-3: #004E8C;
+  --chart-4: #0A1A5F;
+  --chart-5: #1A2A5F;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #333333;
+  --sidebar-primary: #0A1A5F;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #F5F5F5;
+  --sidebar-accent-foreground: #333333;
+  --sidebar-border: #e5e7eb;
+  --sidebar-ring: #4AD8E0;
+  
+  /* BTS Brand Color Variables - Exact Hex Codes from bts.io */
+  --bts-navy: #0A1A5F;           /* Deep navy blue - Footer background */
+  --bts-cyan: #4AD8E0;           /* Light cyan - Logo bar 1 */
+  --bts-mid-blue: #0088C7;       /* Mid blue - Logo bar 2 */
+  --bts-dark-blue: #004E8C;      /* Dark blue - Logo bar 3 */
+  --bts-heading: #1A2A5F;        /* Heading text color */
+  --bts-body: #333333;           /* Body text color */
+  --bts-gray: #F5F5F5;           /* Light gray - Button backgrounds */
+}
+
+.dark {
+  --background: #0A1A5F;
+  --foreground: #ffffff;
+  --card: #0f1f5f;
+  --card-foreground: #ffffff;
+  --popover: #0f1f5f;
+  --popover-foreground: #ffffff;
+  --primary: #4AD8E0;
+  --primary-foreground: #0A1A5F;
+  --secondary: #1A2A5F;
+  --secondary-foreground: #ffffff;
+  --muted: #1A2A5F;
+  --muted-foreground: #a0a0a0;
+  --accent: #4AD8E0;
+  --accent-foreground: #0A1A5F;
+  --destructive: #ef4444;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.15);
+  --ring: #4AD8E0;
+  --chart-1: #4AD8E0;
+  --chart-2: #0088C7;
+  --chart-3: #004E8C;
+  --chart-4: #4AD8E0;
+  --chart-5: #0088C7;
+  --sidebar: #0A1A5F;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #4AD8E0;
+  --sidebar-primary-foreground: #0A1A5F;
+  --sidebar-accent: #1A2A5F;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: #4AD8E0;
+  
+  /* BTS Brand Colors remain the same in dark mode */
+  --bts-navy: #0A1A5F;
+  --bts-cyan: #4AD8E0;
+  --bts-mid-blue: #0088C7;
+  --bts-dark-blue: #004E8C;
+  --bts-heading: #ffffff;
+  --bts-body: #e0e0e0;
+  --bts-gray: #1A2A5F;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--bts-heading);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* BTS Logo Animation */
+@keyframes bts-logo-shimmer {
+  0% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.8;
+  }
+}
+
+.bts-logo-bar {
+  animation: bts-logo-shimmer 3s ease-in-out infinite;
+}
+
+.bts-logo-bar:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.bts-logo-bar:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.bts-logo-bar:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* Custom scrollbar for BTS theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bts-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bts-mid-blue);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bts-dark-blue);
+}
